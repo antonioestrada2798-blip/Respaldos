@@ -1,0 +1,65 @@
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\bin\Debug\net8.0\appsettings.Development.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\bin\Debug\net8.0\appsettings.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\bin\Debug\net8.0\App.staticwebassets.runtime.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\bin\Debug\net8.0\App.staticwebassets.endpoints.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\bin\Debug\net8.0\App.exe
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\bin\Debug\net8.0\App.deps.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\bin\Debug\net8.0\App.runtimeconfig.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\bin\Debug\net8.0\App.dll
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\bin\Debug\net8.0\App.pdb
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.GeneratedMSBuildEditorConfig.editorconfig
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.AssemblyInfoInputs.cache
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.AssemblyInfo.cs
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.csproj.CoreCompileInputs.cache
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.MvcApplicationPartsAssemblyInfo.cache
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.RazorAssemblyInfo.cache
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.RazorAssemblyInfo.cs
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\scopedcss\bundle\App.styles.css
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\scopedcss\projectbundle\App.bundle.scp.css
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\staticwebassets.build.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\staticwebassets.development.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.dll
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\refint\App.dll
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.pdb
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\App.genruntimeconfig.cache
+D:\VHR\Peliculas Utiles\Soluciones\Template\App\obj\Debug\net8.0\ref\App.dll
+D:\Desarrollos\Template\App\bin\Debug\net8.0\appsettings.Development.json
+D:\Desarrollos\Template\App\bin\Debug\net8.0\appsettings.json
+D:\Desarrollos\Template\App\bin\Debug\net8.0\App.staticwebassets.runtime.json
+D:\Desarrollos\Template\App\bin\Debug\net8.0\App.staticwebassets.endpoints.json
+D:\Desarrollos\Template\App\bin\Debug\net8.0\App.exe
+D:\Desarrollos\Template\App\bin\Debug\net8.0\App.deps.json
+D:\Desarrollos\Template\App\bin\Debug\net8.0\App.runtimeconfig.json
+D:\Desarrollos\Template\App\bin\Debug\net8.0\App.dll
+D:\Desarrollos\Template\App\bin\Debug\net8.0\App.pdb
+D:\Desarrollos\Template\App\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.AssemblyInfoInputs.cache
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.AssemblyInfo.cs
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.csproj.CoreCompileInputs.cache
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.MvcApplicationPartsAssemblyInfo.cache
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.RazorAssemblyInfo.cache
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.RazorAssemblyInfo.cs
+D:\Desarrollos\Template\App\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Desarrollos\Template\App\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Desarrollos\Template\App\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Desarrollos\Template\App\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Desarrollos\Template\App\obj\Debug\net8.0\scopedcss\bundle\App.styles.css
+D:\Desarrollos\Template\App\obj\Debug\net8.0\scopedcss\projectbundle\App.bundle.scp.css
+D:\Desarrollos\Template\App\obj\Debug\net8.0\staticwebassets.build.json
+D:\Desarrollos\Template\App\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Desarrollos\Template\App\obj\Debug\net8.0\staticwebassets.development.json
+D:\Desarrollos\Template\App\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Desarrollos\Template\App\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.dll
+D:\Desarrollos\Template\App\obj\Debug\net8.0\refint\App.dll
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.pdb
+D:\Desarrollos\Template\App\obj\Debug\net8.0\App.genruntimeconfig.cache
+D:\Desarrollos\Template\App\obj\Debug\net8.0\ref\App.dll

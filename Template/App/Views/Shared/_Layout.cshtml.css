@@ -1,0 +1,9 @@
+/* CSS con ámbito (scoped) del layout.
+   El tema corporativo y los colores viven en wwwroot/css/site.css.
+   Aquí solo ajustes propios del componente _Layout que no apliquen globalmente. */
+
+a.navbar-brand {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+}

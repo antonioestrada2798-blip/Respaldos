@@ -1,0 +1,142 @@
+/* ===================================================================
+   Películas Útiles — Tema corporativo del portal
+   Identidad visual según Manual de Marca MCMR12.1 (Rev. 2026)
+   Azul institucional  PANTONE 2728 C  #0053A2  (principal)
+   Verde institucional PANTONE 363 EC  #4B863B  (secundario)
+   Tipografía web aprobada: Montserrat
+   Estrategia: sobrescribir las variables de Bootstrap 5 + utilidades propias.
+   =================================================================== */
+
+:root {
+    /* ---- Paleta de marca ---- */
+    --pu-azul: #0053A2;          /* PANTONE 2728 C */
+    --pu-azul-dark: #00407e;
+    --pu-azul-soft: #e7f0f9;
+    --pu-verde: #4B863B;         /* PANTONE 363 EC */
+    --pu-verde-dark: #3c6e2f;
+    --pu-verde-soft: #ecf4e8;
+
+    /* Acentos del símbolo (molinete) */
+    --pu-amarillo: #ffc400;      /* PANTONE 109 EC  */
+    --pu-naranja:  #f26a21;      /* PANTONE 1505 EC */
+    --pu-rojo:     #d9531e;      /* PANTONE 173 EC  */
+    --pu-purpura:  #8e258d;      /* PANTONE 255 EC  */
+    --pu-violeta:  #5b2d8e;      /* PANTONE 268 EC  */
+
+    /* Superficies y tinta (tema claro) */
+    --pu-bg: #eef2f6;
+    --pu-panel: #ffffff;
+    --pu-line: #d7dee7;
+    --pu-ink: #16202e;
+    --pu-ink-dim: #5c6b7d;
+
+    /* ---- Overrides de Bootstrap (variables que sí lee el CSS compilado) ---- */
+    --bs-primary: #0053A2;
+    --bs-primary-rgb: 0, 83, 162;
+    --bs-success: #4B863B;
+    --bs-success-rgb: 75, 134, 59;
+    --bs-link-color: #0053A2;
+    --bs-link-color-rgb: 0, 83, 162;
+    --bs-link-hover-color: #00407e;
+    --bs-link-hover-color-rgb: 0, 64, 126;
+    --bs-body-color: #16202e;
+    --bs-body-color-rgb: 22, 32, 46;
+    --bs-body-bg: #eef2f6;
+    --bs-emphasis-color: #16202e;
+    --bs-border-radius: .625rem;
+    --bs-focus-ring-color: rgba(0, 83, 162, .25);
+    --bs-font-sans-serif: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html { font-size: 14px; position: relative; }
+@media (min-width: 768px) { html { font-size: 16px; } }
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--pu-bg);
+    color: var(--pu-ink);
+    font-family: var(--bs-font-sans-serif);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ---- Botones de marca (Bootstrap compila los colores, hay que reasignar sus vars) ---- */
+.btn-primary {
+    --bs-btn-bg: var(--pu-azul);
+    --bs-btn-border-color: var(--pu-azul);
+    --bs-btn-hover-bg: var(--pu-azul-dark);
+    --bs-btn-hover-border-color: var(--pu-azul-dark);
+    --bs-btn-active-bg: var(--pu-azul-dark);
+    --bs-btn-active-border-color: var(--pu-azul-dark);
+    --bs-btn-disabled-bg: var(--pu-azul);
+    --bs-btn-disabled-border-color: var(--pu-azul);
+}
+.btn-outline-primary {
+    --bs-btn-color: var(--pu-azul);
+    --bs-btn-border-color: var(--pu-azul);
+    --bs-btn-hover-bg: var(--pu-azul);
+    --bs-btn-hover-border-color: var(--pu-azul);
+    --bs-btn-active-bg: var(--pu-azul);
+    --bs-btn-active-border-color: var(--pu-azul);
+}
+.btn-success {
+    --bs-btn-bg: var(--pu-verde);
+    --bs-btn-border-color: var(--pu-verde);
+    --bs-btn-hover-bg: var(--pu-verde-dark);
+    --bs-btn-hover-border-color: var(--pu-verde-dark);
+    --bs-btn-active-bg: var(--pu-verde-dark);
+    --bs-btn-active-border-color: var(--pu-verde-dark);
+}
+
+/* ---- Barra superior (topbar clara con logo a color y borde azul) ---- */
+.pu-topbar {
+    background: var(--pu-panel);
+    border-bottom: 3px solid var(--pu-azul);
+    box-shadow: 0 1px 0 rgba(16, 32, 46, .04), 0 6px 18px rgba(16, 32, 46, .05);
+}
+.pu-logo { height: 44px; width: auto; display: block; }
+.pu-navlink {
+    color: var(--pu-ink-dim);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    font-size: .85rem;
+}
+.pu-navlink:hover,
+.pu-navlink:focus,
+.pu-navlink.active {
+    color: var(--pu-azul);
+}
+
+/* ---- Contenido (empuja el footer al fondo) ---- */
+.pu-main { flex: 1 0 auto; }
+
+/* ---- Pie de página (azul institucional con eslogan) ---- */
+.pu-footer {
+    flex-shrink: 0;
+    background: var(--pu-azul);
+    color: #cfe1f3;
+    font-size: .8rem;
+}
+.pu-slogan { color: #fff; font-style: italic; font-weight: 600; letter-spacing: .5px; }
+.pu-footer a { color: #cfe1f3; text-decoration: none; }
+.pu-footer a:hover { color: #fff; text-decoration: underline; }
+
+/* ---- Tarjetas / paneles corporativos ---- */
+.pu-card {
+    background: var(--pu-panel);
+    border: 1px solid var(--pu-line);
+    border-top: 4px solid var(--pu-azul);
+    border-radius: var(--bs-border-radius);
+    box-shadow: 0 2px 4px rgba(16, 32, 46, .04), 0 8px 24px rgba(16, 32, 46, .06);
+}
+
+/* Cinta de acentos (molinete) para detalles superiores opcionales */
+.pu-accent-bar {
+    height: 4px;
+    background: linear-gradient(90deg,
+        var(--pu-azul) 0 20%, var(--pu-verde) 20% 36%, var(--pu-amarillo) 36% 52%,
+        var(--pu-naranja) 52% 68%, var(--pu-rojo) 68% 80%, var(--pu-purpura) 80% 90%,
+        var(--pu-violeta) 90% 100%);
+}
